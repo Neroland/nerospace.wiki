@@ -16,12 +16,22 @@ A reference for Nerospace's non-block items. (Blocks have their own pages — se
 ## Tools
 - **Nerosium Pickaxe** — iron-tier mining, higher durability and a small attack bonus. Craft:
   3 Nerosium Ingots over two sticks (standard pickaxe pattern).
+- **[Configurator](Configurator)** — the pipe-network tool: per-face × per-layer I/O modes, with a
+  full configuration panel on sneak-right-click.
+- **Pipe Filter / Speed Upgrade / Capacity Upgrade** — see
+  [Pipe Filters and Upgrades](Pipe-Filters-and-Upgrades).
 
 ## Oxygen Suit
 A four-piece nerosteel armour set — **Helmet, Chestplate, Leggings, Boots** — that doubles as personal
 life support. Wearing the **full set** lets you breathe off-world away from a generator/pad; it draws
 from a finite air tank that refills in any breathable zone (so it greatly extends your air rather than
 being infinite). Diamond-class protection, repaired with nerosteel.
+
+The suit also refills at **airlocks**: standing within a few blocks of a [Gas Tank](Gas-Tank) or
+[Oxygen Generator](Oxygen-Generator) that holds Oxygen tops the suit up from that store (draining the
+gas). A **Tier 2 Oxygen Suit** (each piece = Tier 1 piece + 4 Cindrite) doubles the air tank (600)
+and the airlock refill speed — a mixed T1/T2 set counts as Tier 1. See **[Oxygen Suit](Oxygen-Suit)**
+for the full page.
 
 ## Rockets & Fuel
 - **Rocket Fuel Canister** — a stackable fuel unit. Craft (shapeless): Blaze Powder + Coal +
