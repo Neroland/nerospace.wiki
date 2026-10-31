@@ -2,9 +2,19 @@
 
 - [Home](Home)
 - [Getting Started](Getting-Started)
+- [Upgrading to 2.0](Upgrading-to-2.0)
 - [Powering Machines](Powering-Machines)
 - [Star Guide](Star-Guide)
 - [Planet Gravity](Planet-Gravity)
+- [Planet Clock and Weather](Planet-Clock-and-Weather)
+- [Luna](Luna)
+- [Mars](Mars)
+- [Cindara](Cindara)
+- [Glacira](Glacira)
+- [Greenxertz](Greenxertz)
+- [Nyxara](Nyxara)
+- [Orbital Stations](Orbital-Stations)
+- [Landing Pads](Landing-Pads)
 - [Neroland Core](Neroland-Core)
 
 **Blocks — Ores**
