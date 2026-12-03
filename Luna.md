@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/luna/>
+
 # Luna
 
 Luna is the first world past the station: grey, silent and slow. It is airless (bring a suit and oxygen),

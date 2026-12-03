@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/launch-pad-build-guide/>
+
 # Launch Pad Build Guide
 
 <!-- nerospace:render -->

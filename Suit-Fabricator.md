@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/suit-fabricator/>
+
 # Suit Fabricator
 
 The Suit Fabricator (`nerospace:suit_fabricator`) is where a Pathfinder Suit is fitted.

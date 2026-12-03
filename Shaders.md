@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/shaders/>
+
 # Shaders
 
 Nerospace works with shader packs through **Iris** (Fabric and NeoForge). You do not need a shader mod to

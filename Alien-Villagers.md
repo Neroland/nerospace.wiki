@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/alien-villagers/>
+
 # Alien Villagers
 
 The social aliens of the Nerospace planets — wary wanderers you win over to unlock trades and grow a

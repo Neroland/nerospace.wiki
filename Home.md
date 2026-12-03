@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/>
+
 # Nerospace Wiki
 
 **Nerospace** is a space-exploration / tech-progression mod for Minecraft (Java Edition), for

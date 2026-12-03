@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/gas-tank/>
+
 # Gas Tank
 
 > **Moved to Neroland Core.** The Gas Tank now ships in the shared

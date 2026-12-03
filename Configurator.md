@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/configurator/>
+
 # Configurator
 
 The network tool — sets what each pipe face does, per resource layer.

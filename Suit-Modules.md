@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/suit-modules/>
+
 # Suit modules
 
 Modules are installed only at the [Suit Fabricator](Suit-Fabricator). You cannot swap modules in the field. Hover any module, weave, lining or plating item, or a module's row in the Suit Panel, to see what it does, where it fits and what it costs.

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/cargo-pad/>
+
 # Cargo Pad
 
 The **Cargo Pad** is the endpoint of an automated supply line: a launch-pad plate with a 27-slot hold,

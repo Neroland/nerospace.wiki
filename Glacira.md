@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/glacira/>
+
 # Glacira
 
 Glacira is a **Tier 4** destination: blue ice plains, frozen methane lakes and slick ice spires under a pale sun, with

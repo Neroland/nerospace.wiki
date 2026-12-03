@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/xertz-quartz-ore/>
+
 # Xertz Quartz Ore
 
 > **Moved to Neroland Core.** Since Neroland Core 1.25.0 this ore and the material it drops are Core

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/planet-clock-and-weather/>
+
 # Planet Clock and Weather
 
 From 2.0 every Nerospace world keeps its own time and has its own weather. Both are decided by the server, saved with

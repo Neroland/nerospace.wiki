@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/upgrading-to-2.0/>
+
 # Upgrading to 2.0
 
 > **Alpha:** 2.0 is under active testing. Back up your save before upgrading; planet performance and some sky effects are still being investigated.

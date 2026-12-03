@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/rockets/>
+
 # Rockets
 
 The four crewed rockets that carry you off-world, what each one looks like, and what it does on the

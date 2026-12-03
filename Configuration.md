@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/configuration/>
+
 # Configuration
 
 Nerospace's config is small on purpose. The mod keeps its base balance numbers in code. Packs and

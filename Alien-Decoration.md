@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/alien-decoration/>
+
 # Alien Decoration
 
 A Greenxertz decoration block family used by the alien structures — and free for you to build with.

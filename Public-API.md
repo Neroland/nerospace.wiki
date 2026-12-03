@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/public-api/>
+
 # Public Integration API
 
 Nerospace exposes one supported integration surface for other mods: the Java package

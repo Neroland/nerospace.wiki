@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/oxygen-suit/>
+
 # Pathfinder Suit
 
 One four-piece suit replaces the old Tier 1, Tier 2, Thermal and Cryo suits. You upgrade it by **frame** and fit it with **weaves**, **linings** and **modules**. It breathes Nerospace oxygen. Powered modules use Neroland Core energy (FE). Breathing and hazard shielding never use energy, so a flat battery cannot kill you.

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/nyxara/>
+
 # Nyxara
 
 Nyxara is a late-game, tidally locked world. Its sun never moves: it hangs on the **western** horizon forever, while a

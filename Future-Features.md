@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/future-features/>
+
 # Future Features
 
 A longer-term wish list — ideas under consideration after 1.0, not commitments. Feedback is welcome

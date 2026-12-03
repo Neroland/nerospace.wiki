@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/item-store/>
+
 # Item Store
 
 > **Moved to Neroland Core.** The Item Store now ships in the shared

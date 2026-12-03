@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/items/>
+
 # Items
 
 A reference for Nerospace's non-block items. (Blocks have their own pages — see the sidebar.)

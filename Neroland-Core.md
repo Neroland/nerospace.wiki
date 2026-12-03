@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/neroland-core/>
+
 # Neroland Core
 
 Nerospace is built on **Neroland Core** (mod id `nerolandcore`), the shared foundation library for the

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/mars/>
+
 # Mars
 
 Mars is a **Tier 2** destination: rust-red dunes, banded canyons and a frozen polar cap under a butterscotch sky.

@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/powering-machines/>
+
 # Powering Machines
 
 Most Nerospace machines need power (shown as **FE**). They do **not** make power themselves. If a

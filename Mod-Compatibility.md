@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/mod-compatibility/>
+
 # Mod Compatibility
 
 What Nerospace shares with the other mods in your pack, and what it keeps to itself. Nothing here

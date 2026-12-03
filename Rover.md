@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/rover/>
+
 # Mars Rover
 
 A six-wheeled electric buggy for getting around a planet without walking. It seats **two** (a driver and one

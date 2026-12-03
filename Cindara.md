@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/cindara/>
+
 # Cindara
 
 Cindara is a **Tier 3** destination: ember-cracked ash under a red giant that eclipses into dusk.

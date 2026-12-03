@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/creative-source-blocks/>
+
 # Creative Source Blocks
 
 > **Moved to Neroland Core.** The Creative storage blocks now ship in the shared

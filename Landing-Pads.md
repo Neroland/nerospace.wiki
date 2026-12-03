@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/landing-pads/>
+
 # Landing Pads
 
 Where does a rocket come down? From 2.0 a rocket **always lands centred on a pad, facing the pad's front**,

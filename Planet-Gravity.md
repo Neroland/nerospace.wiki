@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/planet-gravity/>
+
 # Planet Gravity
 
 Every world in Nerospace pulls with its **own gravity**. The Overworld feels normal, the

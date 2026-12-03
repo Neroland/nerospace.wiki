@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/upgrade-modules/>
+
 # Upgrade Modules & Frame Casing
 
 The crafting parts and tuning cards for the [Quarry Controller](Quarry-Controller). The modules are a

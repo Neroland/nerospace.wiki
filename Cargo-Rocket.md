@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/cargo-rocket/>
+
 # Cargo Rocket
 
 An **uncrewed** rocket that carries a [Cargo Pad](Cargo-Pad)'s hold to another pad. Nobody boards it,

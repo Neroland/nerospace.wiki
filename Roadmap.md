@@ -1,3 +1,5 @@
+> Read this page on the NerolandMC website, with search and the rest of the docs: <https://nerolandmc.net/wiki/nerospace/roadmap/>
+
 # Roadmap
 
 A public, high-level view of where Nerospace is and where it's going. **1.0.0 is the first full
